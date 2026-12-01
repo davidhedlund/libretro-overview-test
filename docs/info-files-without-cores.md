@@ -7,7 +7,6 @@
 | [anybor_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anybor_libretro.info) |
 | [anygm_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anygm_libretro.info) |
 | [beetle_saturn_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/beetle_saturn_libretro.info) |
-| [bennugd_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/bennugd_libretro.info) |
 | [bnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/bnes_libretro.info) |
 | [boytacean_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/boytacean_libretro.info) |
 | [chimerasnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/chimerasnes_libretro.info) |

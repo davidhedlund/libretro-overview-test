@@ -17,6 +17,7 @@
 | azahar | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/azahar_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/azahar.md) |
 | b2 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/b2_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/b2.md) |
 | bbkemu | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bbkemu_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bbkemu.md) |
+| bennugd | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bennugd_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/bennugd.md) |
 | bk | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bk_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bk.md) |
 | blastem | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/blastem_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/blastem.md) |
 | bluemsx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bluemsx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bluemsx.md) |
