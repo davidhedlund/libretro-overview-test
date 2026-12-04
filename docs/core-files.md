@@ -76,7 +76,7 @@
 | ffmpeg | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/ffmpeg_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/ffmpeg.md) |
 | fixgb | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/fixgb_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/fixgb.md) |
 | fixnes | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/fixnes_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/fixnes.md) |
-| flashem | [❌ No](https://github.com/libretro/libretro-super/tree/master/dist/info/flashem_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/flashem.md) |
+| flashem | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/flashem_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/flashem.md) |
 | flycast | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/flycast_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/flycast.md) |
 | fmsx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/fmsx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/fmsx.md) |
 | freechaf | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/freechaf_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/freechaf.md) |
