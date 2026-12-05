@@ -12,7 +12,6 @@
 | [chimerasnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/chimerasnes_libretro.info) |
 | [citra_canary_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/citra_canary_libretro.info) |
 | [cruzes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cruzes_libretro.info) |
-| [cubspielecom_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cubspielecom_libretro.info) |
 | [directxbox_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/directxbox_libretro.info) |
 | [dolphin_launcher_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dolphin_launcher_libretro.info) |
 | [duckstation_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/duckstation_libretro.info) |

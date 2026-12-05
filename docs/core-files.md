@@ -44,6 +44,7 @@
 | coolbaremu | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/coolbaremu_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/coolbaremu.md) |
 | craft | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/craft_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/craft.md) |
 | crocods | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/crocods_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/crocods.md) |
+| cubspielecom | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/cubspielecom_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/cubspielecom.md) |
 | daphne | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/daphne_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/daphne.md) |
 | desmume | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/desmume_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/desmume.md) |
 | desmume2015 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/desmume2015_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/desmume2015.md) |

@@ -46,6 +46,7 @@
 | coolbaremu | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/coolbaremu_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/coolbaremu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/coolbaremu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/coolbaremu_libretro_android.so.zip) |
 | craft | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/craft_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/craft_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/craft_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/craft_libretro_android.so.zip) |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/crocods_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/crocods_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/crocods_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/crocods_libretro_android.so.zip) |
+| cubspielecom | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | daphne | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/daphne_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/daphne_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/daphne_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/daphne_libretro_android.so.zip) |
 | desmume | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/desmume_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/desmume_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/desmume_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/desmume_libretro_android.so.zip) |
 | desmume2015 | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/desmume2015_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/desmume2015_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/desmume2015_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/desmume2015_libretro_android.so.zip) |
@@ -331,6 +332,7 @@
 | coolbaremu | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios-arm64/latest/coolbaremu_libretro.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/coolbaremu_libretro.dylib.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/coolbaremu_libretro.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/tvos-arm64/latest/coolbaremu_libretro.dylib.zip) |
 | craft | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios/latest/craft_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios9/latest/craft_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios-arm64/latest/craft_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/craft_libretro.dylib.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/craft_libretro.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/tvos-arm64/latest/craft_libretro_tvos.dylib.zip) |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios/latest/crocods_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios9/latest/crocods_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios-arm64/latest/crocods_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/crocods_libretro.dylib.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/crocods_libretro.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/tvos-arm64/latest/crocods_libretro_tvos.dylib.zip) |
+| cubspielecom | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios-arm64/latest/cubspielecom_libretro_ios.dylib.zip) | ❌ No | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/cubspielecom_libretro.dylib.zip) | ❌ No |
 | daphne | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios/latest/daphne_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios9/latest/daphne_libretro_ios.dylib.zip) | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/daphne_libretro.dylib.zip) | ❌ No |
 | desmume | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios/latest/desmume_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios9/latest/desmume_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios-arm64/latest/desmume_libretro_ios.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/arm64/latest/desmume_libretro.dylib.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/desmume_libretro.dylib.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/apple/tvos-arm64/latest/desmume_libretro_tvos.dylib.zip) |
 | desmume2015 | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/ios9/latest/desmume2015_libretro_ios.dylib.zip) | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/apple/osx/x86_64/latest/desmume2015_libretro.dylib.zip) | ❌ No |
@@ -616,6 +618,7 @@
 | coolbaremu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | craft | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | crocods | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| cubspielecom | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | daphne | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | desmume | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | desmume2015 | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -901,6 +904,7 @@
 | coolbaremu | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/coolbaremu_libretro.so.zip) | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86/latest/coolbaremu_libretro.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86_64/latest/coolbaremu_libretro.so.zip) |
 | craft | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/craft_libretro.so.zip) | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86/latest/craft_libretro.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86_64/latest/craft_libretro.so.zip) |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/crocods_libretro.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/linux/armhf/latest/crocods_libretro.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86/latest/crocods_libretro.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86_64/latest/crocods_libretro.so.zip) |
+| cubspielecom | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/cubspielecom_libretro.so.zip) | ❌ No | ❌ No | ❌ No | ❌ No |
 | daphne | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | desmume | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/desmume_libretro.so.zip) | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86/latest/desmume_libretro.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86_64/latest/desmume_libretro.so.zip) |
 | desmume2015 | [✅ Yes](https://buildbot.libretro.com/nightly/linux/aarch64/latest/desmume2015_libretro.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/armv7-neon-hf/latest/desmume2015_libretro.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/linux/x86_64/latest/desmume2015_libretro.so.zip) |
@@ -1186,6 +1190,7 @@
 | coolbaremu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | craft | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/crocods_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/crocods_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/crocods_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/crocods_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/crocods_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/crocods_libretro.rpx.zip) |
+| cubspielecom | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | daphne | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | desmume | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/desmume_libretro_libnx.nro.zip) | ❌ No | ❌ No |
 | desmume2015 | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -1471,6 +1476,7 @@
 | coolbaremu | ❌ No | ❌ No |
 | craft | ❌ No | ❌ No |
 | crocods | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/playstation/psp/latest/crocods_libretro_psp.PBP.zip) |
+| cubspielecom | ❌ No | ❌ No |
 | daphne | ❌ No | ❌ No |
 | desmume | ❌ No | ❌ No |
 | desmume2015 | ❌ No | ❌ No |
@@ -1756,6 +1762,7 @@
 | coolbaremu | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/coolbaremu_libretro.so.zip) |
 | craft | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/craft_libretro.so.zip) |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/crocods_libretro.so.zip) |
+| cubspielecom | ❌ No |
 | daphne | ❌ No |
 | desmume | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/desmume_libretro.so.zip) |
 | desmume2015 | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/desmume2015_libretro.so.zip) |
@@ -2041,6 +2048,7 @@
 | coolbaremu | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86/latest/coolbaremu_libretro.dll.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86_64/latest/coolbaremu_libretro.dll.zip) |
 | craft | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86/latest/craft_libretro.dll.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86_64/latest/craft_libretro.dll.zip) |
 | crocods | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86/latest/crocods_libretro.dll.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86_64/latest/crocods_libretro.dll.zip) |
+| cubspielecom | ❌ No | ❌ No |
 | daphne | ❌ No | ❌ No |
 | desmume | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86_64/latest/desmume_libretro.dll.zip) |
 | desmume2015 | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86/latest/desmume2015_libretro.dll.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/windows/x86_64/latest/desmume2015_libretro.dll.zip) |
