@@ -2621,6 +2621,7 @@
 | [flycast_gles2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/flycast_gles2_libretro.info) |
 | [freej2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_libretro.info) |
 | [freej2me_plus_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_plus_libretro.info) |
+| [gba_ds_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) |
 | [imageviewer_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/imageviewer_libretro.info) |
 | [jgenesis_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jgenesis_libretro.info) |
 | [mame2009_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mame2009_libretro.info) |
@@ -2722,6 +2723,7 @@
 | [hakux-lr.md](https://github.com/libretro/docs/tree/master/docs/library/hakux-lr.md) |
 | [higan_accuracy.md](https://github.com/libretro/docs/tree/master/docs/library/higan_accuracy.md) |
 | [imageviewer.md](https://github.com/libretro/docs/tree/master/docs/library/imageviewer.md) |
+| [lavaxemu.md](https://github.com/libretro/docs/tree/master/docs/library/lavaxemu.md) |
 | [lowres_nx.md](https://github.com/libretro/docs/tree/master/docs/library/lowres_nx.md) |
 | [lrps2.md](https://github.com/libretro/docs/tree/master/docs/library/lrps2.md) |
 | [mame_2003.md](https://github.com/libretro/docs/tree/master/docs/library/mame_2003.md) |

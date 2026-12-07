@@ -33,6 +33,7 @@
 | [hakux-lr.md](https://github.com/libretro/docs/tree/master/docs/library/hakux-lr.md) |
 | [higan_accuracy.md](https://github.com/libretro/docs/tree/master/docs/library/higan_accuracy.md) |
 | [imageviewer.md](https://github.com/libretro/docs/tree/master/docs/library/imageviewer.md) |
+| [lavaxemu.md](https://github.com/libretro/docs/tree/master/docs/library/lavaxemu.md) |
 | [lowres_nx.md](https://github.com/libretro/docs/tree/master/docs/library/lowres_nx.md) |
 | [lrps2.md](https://github.com/libretro/docs/tree/master/docs/library/lrps2.md) |
 | [mame_2003.md](https://github.com/libretro/docs/tree/master/docs/library/mame_2003.md) |
