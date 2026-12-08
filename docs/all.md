@@ -2601,9 +2601,11 @@
 | [advanced_tests_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/advanced_tests_libretro.info) |
 | [anybor_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anybor_libretro.info) |
 | [anygm_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anygm_libretro.info) |
+| [azahar_splitscreen_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/azahar_splitscreen_libretro.info) |
 | [beetle_saturn_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/beetle_saturn_libretro.info) |
 | [bnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/bnes_libretro.info) |
 | [boytacean_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/boytacean_libretro.info) |
+| [brimir_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/brimir_libretro.info) |
 | [chimerasnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/chimerasnes_libretro.info) |
 | [citra_canary_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/citra_canary_libretro.info) |
 | [cruzes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cruzes_libretro.info) |
@@ -2621,9 +2623,11 @@
 | [flycast_gles2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/flycast_gles2_libretro.info) |
 | [freej2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_libretro.info) |
 | [freej2me_plus_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_plus_libretro.info) |
+| [funacan_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/funacan_libretro.info) |
 | [gba_ds_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) |
 | [imageviewer_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/imageviewer_libretro.info) |
 | [jgenesis_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jgenesis_libretro.info) |
+| [lavaxemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lavaxemu_libretro.info) |
 | [mame2009_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mame2009_libretro.info) |
 | [mess2015_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mess2015_libretro.info) |
 | [mgba_splitscreen_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mgba_splitscreen_libretro.info) |
@@ -2636,6 +2640,7 @@
 | [onscripter_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/onscripter_libretro.info) |
 | [onsyuri_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/onsyuri_libretro.info) |
 | [open-source-notices.info_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/open-source-notices.info_libretro.info) |
+| [opencdi_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/opencdi_libretro.info) |
 | [opentyrian_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/opentyrian_libretro.info) |
 | [parallel_gx1_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/parallel_gx1_libretro.info) |
 | [parallel_gx2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/parallel_gx2_libretro.info) |
@@ -2656,10 +2661,12 @@
 | [rustation_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/rustation_libretro.info) |
 | [rvvm_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/rvvm_libretro.info) |
 | [sdlpal_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/sdlpal_libretro.info) |
+| [shadps4_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/shadps4_libretro.info) |
 | [simcp_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/simcp_libretro.info) |
 | [sm2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/sm2_libretro.info) |
 | [snowfishemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/snowfishemu_libretro.info) |
 | [stonesoup_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/stonesoup_libretro.info) |
+| [supersnes9x_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/supersnes9x_libretro.info) |
 | [syobonaction_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/syobonaction_libretro.info) |
 | [tempgba_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/tempgba_libretro.info) |
 | [test_netplay_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/test_netplay_libretro.info) |
@@ -2681,8 +2688,10 @@
 | [uxn_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/uxn_libretro.info) |
 | [v_bear_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/v_bear_libretro.info) |
 | [vice_x64dtv_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/vice_x64dtv_libretro.info) |
+| [video_capture_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/video_capture_libretro.info) |
 | [vidtest_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/vidtest_libretro.info) |
 | [vitavoyager_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/vitavoyager_libretro.info) |
+| [vxpemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/vxpemu_libretro.info) |
 | [x64sdl_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/x64sdl_libretro.info) |
 | [yaps2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/yaps2_libretro.info) |
 | [zcdi_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/zcdi_libretro.info) |
