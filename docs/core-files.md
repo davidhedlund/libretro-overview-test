@@ -89,6 +89,7 @@
 | gam4980 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gam4980_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gam4980.md) |
 | gambatte | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gambatte_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gambatte.md) |
 | gametank | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gametank_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gametank.md) |
+| gba_ds | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/gba_ds.md) |
 | gearboy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearboy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearboy.md) |
 | gearcoleco | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearcoleco_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearcoleco.md) |
 | geargrafx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geargrafx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/geargrafx.md) |

@@ -29,7 +29,6 @@
 | [freej2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_libretro.info) |
 | [freej2me_plus_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_plus_libretro.info) |
 | [funacan_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/funacan_libretro.info) |
-| [gba_ds_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) |
 | [imageviewer_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/imageviewer_libretro.info) |
 | [jgenesis_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jgenesis_libretro.info) |
 | [lavaxemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lavaxemu_libretro.info) |
