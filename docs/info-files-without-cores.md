@@ -66,7 +66,6 @@
 | [rustation_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/rustation_libretro.info) |
 | [rvvm_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/rvvm_libretro.info) |
 | [sdlpal_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/sdlpal_libretro.info) |
-| [shadps4_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/shadps4_libretro.info) |
 | [simcp_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/simcp_libretro.info) |
 | [sm2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/sm2_libretro.info) |
 | [snowfishemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/snowfishemu_libretro.info) |

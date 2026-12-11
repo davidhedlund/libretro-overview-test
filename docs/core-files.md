@@ -222,6 +222,7 @@
 | sameboy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/sameboy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/sameboy.md) |
 | sameduck | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/sameduck_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/sameduck.md) |
 | scummvm | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/scummvm_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/scummvm.md) |
+| shadps4 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/shadps4_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/shadps4.md) |
 | skyemu | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/skyemu_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/skyemu.md) |
 | smsplus | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/smsplus_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/smsplus.md) |
 | snes9x | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/snes9x_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/snes9x.md) |
