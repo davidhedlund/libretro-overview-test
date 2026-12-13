@@ -1475,7 +1475,7 @@
 | atari800 | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/atari800_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/atari800_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/atari800_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/atari800_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/atari800_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/atari800_libretro.rpx.zip) |
 | azahar | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | b2 | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
-| bbkemu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| bbkemu | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bbkemu_libretro_libnx.a.zip) | ❌ No | ❌ No |
 | bennugd | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | bk | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/bk_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/bk_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/bk_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bk_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/bk_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/bk_libretro.rpx.zip) |
 | blastem | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -1508,7 +1508,7 @@
 | desmume | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/desmume_libretro_libnx.nro.zip) | ❌ No | ❌ No |
 | desmume2015 | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | dice | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/dice_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/dice_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/dice_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dice_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/dice_libretro_wii.dol.zip) | ❌ No |
-| dingooemu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| dingooemu | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dingooemu_libretro_libnx.a.zip) | ❌ No | ❌ No |
 | dinothawr | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dinothawr_libretro_libnx.nro.zip) | ❌ No | ❌ No |
 | dirksimple | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | dolphin | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -1570,7 +1570,7 @@
 | higan_sfc | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | higan_sfc_balanced | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | holani | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
-| hyperscanemu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| hyperscanemu | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hyperscanemu_libretro_libnx.a.zip) | ❌ No | ❌ No |
 | hypseushw | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | irogb | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | ishiiruka | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -1624,7 +1624,7 @@
 | mupen64plus_next_gles3 | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | n64emu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
 | na | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
-| native32emu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| native32emu | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/native32emu_libretro_libnx.a.zip) | ❌ No | ❌ No |
 | nekop2 | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/nekop2_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/nekop2_libretro.cia.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/nekop2_libretro.rpx.zip) |
 | neocd | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/neocd_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/neocd_libretro.cia.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/neocd_libretro_libnx.nro.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/neocd_libretro.rpx.zip) |
 | nestopia | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/nestopia_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/nestopia_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/nestopia_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nestopia_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/nestopia_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/nestopia_libretro.rpx.zip) |
@@ -1689,7 +1689,7 @@
 | snes9x2005 | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/snes9x2005_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/snes9x2005_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/snes9x2005_libretro_ngc.dol.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/snes9x2005_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/snes9x2005_libretro.rpx.zip) |
 | snes9x2005_plus | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/snes9x2005_plus_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/snes9x2005_plus_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/snes9x2005_plus_libretro_ngc.dol.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/snes9x2005_plus_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/snes9x2005_plus_libretro.rpx.zip) |
 | snes9x2010 | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/snes9x2010_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/snes9x2010_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/snes9x2010_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x2010_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/snes9x2010_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/snes9x2010_libretro.rpx.zip) |
-| spmp8000emu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| spmp8000emu | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/spmp8000emu_libretro_libnx.a.zip) | ❌ No | ❌ No |
 | squirreljme | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/squirreljme_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/squirreljme_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/squirreljme_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/squirreljme_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/squirreljme_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/squirreljme_libretro.rpx.zip) |
 | stella | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella_libretro_libnx.nro.zip) | ❌ No | ❌ No |
 | stella2014 | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/3dsx/stella2014_libretro.3dsx.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/3ds/latest/cia/stella2014_libretro.cia.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/ngc/latest/stella2014_libretro_ngc.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2014_libretro_libnx.nro.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wii/latest/stella2014_libretro_wii.dol.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/nintendo/wiiu/latest/stella2014_libretro.rpx.zip) |
@@ -2759,6 +2759,7 @@
 | [microw8.md](https://github.com/libretro/docs/tree/master/docs/library/microw8.md) |
 | [mkxp-z.md](https://github.com/libretro/docs/tree/master/docs/library/mkxp-z.md) |
 | [mr_boom.md](https://github.com/libretro/docs/tree/master/docs/library/mr_boom.md) |
+| [mrpemu.md](https://github.com/libretro/docs/tree/master/docs/library/mrpemu.md) |
 | [mupen64plus.md](https://github.com/libretro/docs/tree/master/docs/library/mupen64plus.md) |
 | [my386.md](https://github.com/libretro/docs/tree/master/docs/library/my386.md) |
 | [neko_project_ii_kai.md](https://github.com/libretro/docs/tree/master/docs/library/neko_project_ii_kai.md) |
@@ -2781,6 +2782,7 @@
 | [vba_m.md](https://github.com/libretro/docs/tree/master/docs/library/vba_m.md) |
 | [vice.md](https://github.com/libretro/docs/tree/master/docs/library/vice.md) |
 | [virtual_jaguar.md](https://github.com/libretro/docs/tree/master/docs/library/virtual_jaguar.md) |
+| [vxpemu.md](https://github.com/libretro/docs/tree/master/docs/library/vxpemu.md) |
 | [wasm-4.md](https://github.com/libretro/docs/tree/master/docs/library/wasm-4.md) |
 | [zcdi.md](https://github.com/libretro/docs/tree/master/docs/library/zcdi.md) |
 | [zesarpcw.md](https://github.com/libretro/docs/tree/master/docs/library/zesarpcw.md) |

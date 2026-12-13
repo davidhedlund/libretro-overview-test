@@ -43,6 +43,7 @@
 | [microw8.md](https://github.com/libretro/docs/tree/master/docs/library/microw8.md) |
 | [mkxp-z.md](https://github.com/libretro/docs/tree/master/docs/library/mkxp-z.md) |
 | [mr_boom.md](https://github.com/libretro/docs/tree/master/docs/library/mr_boom.md) |
+| [mrpemu.md](https://github.com/libretro/docs/tree/master/docs/library/mrpemu.md) |
 | [mupen64plus.md](https://github.com/libretro/docs/tree/master/docs/library/mupen64plus.md) |
 | [my386.md](https://github.com/libretro/docs/tree/master/docs/library/my386.md) |
 | [neko_project_ii_kai.md](https://github.com/libretro/docs/tree/master/docs/library/neko_project_ii_kai.md) |
@@ -65,6 +66,7 @@
 | [vba_m.md](https://github.com/libretro/docs/tree/master/docs/library/vba_m.md) |
 | [vice.md](https://github.com/libretro/docs/tree/master/docs/library/vice.md) |
 | [virtual_jaguar.md](https://github.com/libretro/docs/tree/master/docs/library/virtual_jaguar.md) |
+| [vxpemu.md](https://github.com/libretro/docs/tree/master/docs/library/vxpemu.md) |
 | [wasm-4.md](https://github.com/libretro/docs/tree/master/docs/library/wasm-4.md) |
 | [zcdi.md](https://github.com/libretro/docs/tree/master/docs/library/zcdi.md) |
 | [zesarpcw.md](https://github.com/libretro/docs/tree/master/docs/library/zesarpcw.md) |
