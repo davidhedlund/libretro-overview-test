@@ -9,10 +9,10 @@
 | [azahar_splitscreen_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/azahar_splitscreen_libretro.info) |
 | [beetle_saturn_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/beetle_saturn_libretro.info) |
 | [bnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/bnes_libretro.info) |
-| [boytacean_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/boytacean_libretro.info) |
 | [brimir_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/brimir_libretro.info) |
 | [chimerasnes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/chimerasnes_libretro.info) |
 | [citra_canary_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/citra_canary_libretro.info) |
+| [colortvgame_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/colortvgame_libretro.info) |
 | [cruzes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cruzes_libretro.info) |
 | [directxbox_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/directxbox_libretro.info) |
 | [dolphin_launcher_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dolphin_launcher_libretro.info) |
@@ -29,9 +29,11 @@
 | [freej2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_libretro.info) |
 | [freej2me_plus_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_plus_libretro.info) |
 | [funacan_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/funacan_libretro.info) |
+| [hakux-lr_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/hakux-lr_libretro.info) |
 | [imageviewer_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/imageviewer_libretro.info) |
 | [jgenesis_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jgenesis_libretro.info) |
 | [lavaxemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lavaxemu_libretro.info) |
+| [makecode_arcade_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/makecode_arcade_libretro.info) |
 | [mame2009_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mame2009_libretro.info) |
 | [mess2015_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mess2015_libretro.info) |
 | [mgba_splitscreen_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mgba_splitscreen_libretro.info) |
@@ -59,6 +61,7 @@
 | [pcsx1_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/pcsx1_libretro.info) |
 | [pcsx_rearmed_interpreter_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/pcsx_rearmed_interpreter_libretro.info) |
 | [pcsx_rearmed_neon_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/pcsx_rearmed_neon_libretro.info) |
+| [pom2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/pom2_libretro.info) |
 | [puzzlescript_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/puzzlescript_libretro.info) |
 | [redbook_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/redbook_libretro.info) |
 | [retrodream_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/retrodream_libretro.info) |

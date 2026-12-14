@@ -51,7 +51,6 @@
 | [nside_balanced.md](https://github.com/libretro/docs/tree/master/docs/library/nside_balanced.md) |
 | [redream.md](https://github.com/libretro/docs/tree/master/docs/library/redream.md) |
 | [remote_retropad.md](https://github.com/libretro/docs/tree/master/docs/library/remote_retropad.md) |
-| [riverhorse.md](https://github.com/libretro/docs/tree/master/docs/library/riverhorse.md) |
 | [rp6502.md](https://github.com/libretro/docs/tree/master/docs/library/rp6502.md) |
 | [rvvm.md](https://github.com/libretro/docs/tree/master/docs/library/rvvm.md) |
 | [snes9x_2002.md](https://github.com/libretro/docs/tree/master/docs/library/snes9x_2002.md) |

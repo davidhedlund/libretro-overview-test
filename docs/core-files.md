@@ -23,6 +23,7 @@
 | bluemsx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bluemsx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bluemsx.md) |
 | boom3 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/boom3_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/boom3.md) |
 | boom3_xp | [❌ No](https://github.com/libretro/libretro-super/tree/master/dist/info/boom3_xp_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/boom3_xp.md) |
+| boytacean | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/boytacean_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/boytacean.md) |
 | bsnes | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bsnes_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bsnes.md) |
 | bsnes-jg | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bsnes-jg_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bsnes-jg.md) |
 | bsnes2014_accuracy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/bsnes2014_accuracy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/bsnes2014_accuracy.md) |
@@ -214,6 +215,7 @@
 | reminiscence | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/reminiscence_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/reminiscence.md) |
 | remotejoy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/remotejoy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/remotejoy.md) |
 | retro8 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/retro8_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/retro8.md) |
+| riverhorse | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/riverhorse_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/riverhorse.md) |
 | romcleaner | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/romcleaner_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/romcleaner.md) |
 | rpcs3 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/rpcs3_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/rpcs3.md) |
 | rust_dos | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/rust_dos_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/rust_dos.md) |
