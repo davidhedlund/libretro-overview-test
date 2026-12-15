@@ -63,6 +63,7 @@
 | easyrpg | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/easyrpg_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/easyrpg.md) |
 | ecwolf | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/ecwolf_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/ecwolf.md) |
 | eduke32 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/eduke32_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/eduke32.md) |
+| eka2l1 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/eka2l1_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/eka2l1.md) |
 | emuscv | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/emuscv_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/emuscv.md) |
 | ep128emu_core | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/ep128emu_core_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/ep128emu_core.md) |
 | fbalpha | [❌ No](https://github.com/libretro/libretro-super/tree/master/dist/info/fbalpha_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/fbalpha.md) |
