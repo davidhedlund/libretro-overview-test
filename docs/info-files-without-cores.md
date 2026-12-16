@@ -2,6 +2,7 @@
 | Info |
 | --- |
 | [00_example_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/00_example_libretro.info) |
+| [86box_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/86box_libretro.info) |
 | [FreeIntvTSOverlay_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/FreeIntvTSOverlay_libretro.info) |
 | [advanced_tests_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/advanced_tests_libretro.info) |
 | [anybor_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anybor_libretro.info) |
@@ -16,6 +17,7 @@
 | [cruzes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cruzes_libretro.info) |
 | [directxbox_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/directxbox_libretro.info) |
 | [dolphin_launcher_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dolphin_launcher_libretro.info) |
+| [dosbox_staging_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dosbox_staging_libretro.info) |
 | [duckstation_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/duckstation_libretro.info) |
 | [emucv_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/emucv_libretro.info) |
 | [emux_chip8_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/emux_chip8_libretro.info) |

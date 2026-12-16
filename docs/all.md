@@ -586,12 +586,12 @@
 | vitaquake2-rogue | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/vitaquake2-rogue_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/vitaquake2-rogue_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/vitaquake2-rogue_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/vitaquake2-rogue_libretro_android.so.zip) |
 | vitaquake2-xatrix | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/vitaquake2-xatrix_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/vitaquake2-xatrix_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/vitaquake2-xatrix_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/vitaquake2-xatrix_libretro_android.so.zip) |
 | vitaquake2-zaero | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/vitaquake2-zaero_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/vitaquake2-zaero_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/vitaquake2-zaero_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/vitaquake2-zaero_libretro_android.so.zip) |
-| vitaquake3 | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/vitaquake3_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/vitaquake3_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/vitaquake3_libretro_android.so.zip) |
+| vitaquake3 | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/vitaquake3_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/vitaquake3_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/vitaquake3_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/vitaquake3_libretro_android.so.zip) |
 | wasm4 | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/wasm4_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/wasm4_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/wasm4_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/wasm4_libretro_android.so.zip) |
 | wqxemu | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/wqxemu_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/wqxemu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/wqxemu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/wqxemu_libretro_android.so.zip) |
 | x1 | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/x1_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/x1_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/x1_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/x1_libretro_android.so.zip) |
 | x16emu | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/x16emu_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/x16emu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/x16emu_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/x16emu_libretro_android.so.zip) |
-| xemu | ❌ No | ❌ No | ❌ No | ❌ No | ❌ No |
+| xemu | ❌ No | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/xemu_libretro_android.so.zip) |
 | xenia_edge | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/xenia_edge_libretro_android.so.zip) | ❌ No | ❌ No | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/xenia_edge_libretro_android.so.zip) |
 | xrick | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/xrick_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/xrick_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/xrick_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/xrick_libretro_android.so.zip) |
 | yabasanshiro | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/yabasanshiro_libretro_android.so.zip) | ❌ No | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/armeabi-v7a/yabasanshiro_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86/yabasanshiro_libretro_android.so.zip) | [✅ Yes](https://buildbot.libretro.com/nightly/android/latest/x86_64/yabasanshiro_libretro_android.so.zip) |
@@ -2332,7 +2332,7 @@
 | vitaquake2-rogue | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/vitaquake2-rogue_libretro.so.zip) |
 | vitaquake2-xatrix | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/vitaquake2-xatrix_libretro.so.zip) |
 | vitaquake2-zaero | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/vitaquake2-zaero_libretro.so.zip) |
-| vitaquake3 | ❌ No |
+| vitaquake3 | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/vitaquake3_libretro.so.zip) |
 | wasm4 | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/wasm4_libretro.so.zip) |
 | wqxemu | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/wqxemu_libretro.so.zip) |
 | x1 | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/x1_libretro.so.zip) |
@@ -2642,6 +2642,7 @@
 | Info |
 | --- |
 | [00_example_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/00_example_libretro.info) |
+| [86box_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/86box_libretro.info) |
 | [FreeIntvTSOverlay_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/FreeIntvTSOverlay_libretro.info) |
 | [advanced_tests_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/advanced_tests_libretro.info) |
 | [anybor_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/anybor_libretro.info) |
@@ -2656,6 +2657,7 @@
 | [cruzes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/cruzes_libretro.info) |
 | [directxbox_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/directxbox_libretro.info) |
 | [dolphin_launcher_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dolphin_launcher_libretro.info) |
+| [dosbox_staging_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/dosbox_staging_libretro.info) |
 | [duckstation_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/duckstation_libretro.info) |
 | [emucv_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/emucv_libretro.info) |
 | [emux_chip8_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/emux_chip8_libretro.info) |
