@@ -94,6 +94,7 @@
 | gba_ds | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/gba_ds.md) |
 | gearboy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearboy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearboy.md) |
 | gearcoleco | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearcoleco_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearcoleco.md) |
+| geardox | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geardox_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/geardox.md) |
 | geargrafx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geargrafx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/geargrafx.md) |
 | gearlynx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearlynx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearlynx.md) |
 | gearsystem | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearsystem_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearsystem.md) |
