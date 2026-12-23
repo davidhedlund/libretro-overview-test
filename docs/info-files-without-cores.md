@@ -105,3 +105,4 @@
 | [yaps2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/yaps2_libretro.info) |
 | [zcdi_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/zcdi_libretro.info) |
 | [zesarpcw_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/zesarpcw_libretro.info) |
+| [zmaeeemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/zmaeeemu_libretro.info) |
