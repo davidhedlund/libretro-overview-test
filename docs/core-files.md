@@ -45,7 +45,7 @@
 | coolbaremu | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/coolbaremu_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/coolbaremu.md) |
 | craft | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/craft_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/craft.md) |
 | crocods | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/crocods_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/crocods.md) |
-| cubspielecom | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/cubspielecom_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/cubspielecom.md) |
+| cubspielecom | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/cubspielecom_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/cubspielecom.md) |
 | daphne | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/daphne_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/daphne.md) |
 | desmume | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/desmume_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/desmume.md) |
 | desmume2015 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/desmume2015_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/desmume2015.md) |
@@ -86,6 +86,7 @@
 | freeintv | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/freeintv_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/freeintv.md) |
 | frodo | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/frodo_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/frodo.md) |
 | fsuae | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/fsuae_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/fsuae.md) |
+| funacan | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/funacan_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/funacan.md) |
 | fuse | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/fuse_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/fuse.md) |
 | galaksija | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/galaksija_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/galaksija.md) |
 | gam4980 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gam4980_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gam4980.md) |
@@ -94,7 +95,7 @@
 | gba_ds | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gba_ds_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/gba_ds.md) |
 | gearboy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearboy_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearboy.md) |
 | gearcoleco | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearcoleco_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearcoleco.md) |
-| geardox | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geardox_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/geardox.md) |
+| geardox | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geardox_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/geardox.md) |
 | geargrafx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geargrafx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/geargrafx.md) |
 | gearlynx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearlynx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearlynx.md) |
 | gearsystem | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gearsystem_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gearsystem.md) |
@@ -102,6 +103,7 @@
 | genesis_plus_gx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/genesis_plus_gx_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/genesis_plus_gx.md) |
 | genesis_plus_gx_wide | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/genesis_plus_gx_wide_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/genesis_plus_gx_wide.md) |
 | geolith | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/geolith_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/geolith.md) |
+| gloopy | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gloopy_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/gloopy.md) |
 | gme | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gme_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/gme.md) |
 | gong | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gong_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gong.md) |
 | gpsp | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/gpsp_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/gpsp.md) |

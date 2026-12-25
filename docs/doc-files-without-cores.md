@@ -1,6 +1,8 @@
 # Document Files Without Cores
 | Doc |
 | --- |
+| [anybor.md](https://github.com/libretro/docs/tree/master/docs/library/anybor.md) |
+| [anygm.md](https://github.com/libretro/docs/tree/master/docs/library/anygm.md) |
 | [beetle_bsnes.md](https://github.com/libretro/docs/tree/master/docs/library/beetle_bsnes.md) |
 | [beetle_cygne.md](https://github.com/libretro/docs/tree/master/docs/library/beetle_cygne.md) |
 | [beetle_gba.md](https://github.com/libretro/docs/tree/master/docs/library/beetle_gba.md) |
@@ -51,6 +53,7 @@
 | [neko_project_ii_kai.md](https://github.com/libretro/docs/tree/master/docs/library/neko_project_ii_kai.md) |
 | [nestopia_ue.md](https://github.com/libretro/docs/tree/master/docs/library/nestopia_ue.md) |
 | [nside_balanced.md](https://github.com/libretro/docs/tree/master/docs/library/nside_balanced.md) |
+| [pom2.md](https://github.com/libretro/docs/tree/master/docs/library/pom2.md) |
 | [redream.md](https://github.com/libretro/docs/tree/master/docs/library/redream.md) |
 | [remote_retropad.md](https://github.com/libretro/docs/tree/master/docs/library/remote_retropad.md) |
 | [rp6502.md](https://github.com/libretro/docs/tree/master/docs/library/rp6502.md) |
@@ -71,3 +74,4 @@
 | [wasm-4.md](https://github.com/libretro/docs/tree/master/docs/library/wasm-4.md) |
 | [zcdi.md](https://github.com/libretro/docs/tree/master/docs/library/zcdi.md) |
 | [zesarpcw.md](https://github.com/libretro/docs/tree/master/docs/library/zesarpcw.md) |
+| [zmaeeemu.md](https://github.com/libretro/docs/tree/master/docs/library/zmaeeemu.md) |

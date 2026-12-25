@@ -29,12 +29,14 @@
 | [flycast_gles2_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/flycast_gles2_libretro.info) |
 | [freej2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_libretro.info) |
 | [freej2me_plus_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/freej2me_plus_libretro.info) |
-| [funacan_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/funacan_libretro.info) |
 | [hakux-lr_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/hakux-lr_libretro.info) |
 | [imageviewer_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/imageviewer_libretro.info) |
 | [jgenesis_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jgenesis_libretro.info) |
 | [jraemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jraemu_libretro.info) |
 | [lavaxemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lavaxemu_libretro.info) |
+| [livadix_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/livadix_libretro.info) |
+| [lotusgb_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgb_libretro.info) |
+| [lotusgba_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgba_libretro.info) |
 | [makecode_arcade_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/makecode_arcade_libretro.info) |
 | [mame2009_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mame2009_libretro.info) |
 | [mess2015_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mess2015_libretro.info) |
@@ -45,6 +47,7 @@
 | [mrpemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mrpemu_libretro.info) |
 | [mupen64plus_next_develop_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mupen64plus_next_develop_libretro.info) |
 | [my386_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/my386_libretro.info) |
+| [nano_j2me_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/nano_j2me_libretro.info) |
 | [nes_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/nes_libretro.info) |
 | [onscripter_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/onscripter_libretro.info) |
 | [onsyuri_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/onsyuri_libretro.info) |
