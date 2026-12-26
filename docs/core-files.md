@@ -125,6 +125,8 @@
 | jumpnbump | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/jumpnbump_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/jumpnbump.md) |
 | kronos | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/kronos_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/kronos.md) |
 | linuxloader | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/linuxloader_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/linuxloader.md) |
+| lotusgb | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgb_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/lotusgb.md) |
+| lotusgba | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgba_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/lotusgba.md) |
 | lowresnx | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/lowresnx_libretro.info) | [❌ No](https://github.com/libretro/docs/tree/master/docs/library/lowresnx.md) |
 | lutro | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/lutro_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/lutro.md) |
 | m2000 | [✅ Yes](https://github.com/libretro/libretro-super/tree/master/dist/info/m2000_libretro.info) | [✅ Yes](https://github.com/libretro/docs/tree/master/docs/library/m2000.md) |

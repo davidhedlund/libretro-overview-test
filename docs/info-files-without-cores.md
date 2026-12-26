@@ -35,8 +35,6 @@
 | [jraemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/jraemu_libretro.info) |
 | [lavaxemu_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lavaxemu_libretro.info) |
 | [livadix_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/livadix_libretro.info) |
-| [lotusgb_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgb_libretro.info) |
-| [lotusgba_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/lotusgba_libretro.info) |
 | [makecode_arcade_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/makecode_arcade_libretro.info) |
 | [mame2009_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mame2009_libretro.info) |
 | [mess2015_libretro.info](https://github.com/libretro/libretro-super/tree/master/dist/info/mess2015_libretro.info) |
