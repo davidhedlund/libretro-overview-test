@@ -1802,7 +1802,7 @@
 | boom3 | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/boom3_libretro.so.zip) |
 | boom3_xp | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/boom3_xp_libretro.so.zip) |
 | boytacean | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/boytacean_libretro.so.zip) |
-| bsnes | ❌ No |
+| bsnes | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/bsnes_libretro.so.zip) |
 | bsnes-jg | [✅ Yes](https://buildbot.libretro.com/nightly/webos/armv7a/latest/bsnes-jg_libretro.so.zip) |
 | bsnes2014_accuracy | ❌ No |
 | bsnes2014_balanced | ❌ No |
